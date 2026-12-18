@@ -1,0 +1,51 @@
+# Meta 全域名规则集 for Loon
+# 覆盖 Muse / Meta AI / Facebook / Instagram / WhatsApp / Messenger / Threads / Oculus
+# 由 Muse 维护，2026-12-18
+# 用法：Loon 规则订阅添加本文件 raw 链接，策略选你的 Meta/Muse 组
+
+# Muse / Meta AI
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
+
+# Facebook
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fb.watch
+DOMAIN-SUFFIX,facebookmail.com
+DOMAIN-KEYWORD,facebook
+
+# Instagram
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,ig.me
+DOMAIN-KEYWORD,instagram
+
+# WhatsApp
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,wa.me
+DOMAIN-KEYWORD,whatsapp
+
+# Messenger
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,m.me
+
+# Threads
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net
+
+# Oculus / Horizon
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,metaquest.com
+
+# Meta 基础设施
+DOMAIN-SUFFIX,fbpigeon.com
+DOMAIN-SUFFIX,fburl.com
+DOMAIN-SUFFIX,fbthirdpartypixel.com
+DOMAIN-SUFFIX,atlasdmt.com
+DOMAIN-SUFFIX,parse.com
