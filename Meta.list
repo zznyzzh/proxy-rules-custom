@@ -1,26 +1,37 @@
 # Meta 全域名规则集 for Loon
 # 覆盖 Muse / Meta AI / Facebook / Instagram / WhatsApp / Messenger / Threads / Oculus
-# 由 Muse 维护，2026-12-18
+# 由 Muse 维护，2026-12-25（与 MetaCubeX meta-rules-dat geosite/meta 比对后补全真实服务域名）
 # 用法：Loon 规则订阅添加本文件 raw 链接，策略选你的 Meta/Muse 组
 
 # Muse / Meta AI
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,vibes.ai
 
 # Facebook
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fb.gg
 DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbcdn.com
 DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fbsbx.net
+DOMAIN-SUFFIX,tfbnw.net
 DOMAIN-SUFFIX,fb.watch
 DOMAIN-SUFFIX,facebookmail.com
+DOMAIN-SUFFIX,accountkit.com
 DOMAIN-KEYWORD,facebook
 
 # Instagram
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,igcdn.com
 DOMAIN-SUFFIX,ig.me
 DOMAIN-KEYWORD,instagram
 
@@ -32,6 +43,7 @@ DOMAIN-KEYWORD,whatsapp
 
 # Messenger
 DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,fbmessenger.com
 DOMAIN-SUFFIX,m.me
 
 # Threads
@@ -40,10 +52,13 @@ DOMAIN-SUFFIX,threads.net
 
 # Oculus / Horizon
 DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,ocul.us
 DOMAIN-SUFFIX,oculuscdn.com
 DOMAIN-SUFFIX,metaquest.com
 
 # Meta 基础设施
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,workplace.com
 DOMAIN-SUFFIX,fbpigeon.com
 DOMAIN-SUFFIX,fburl.com
 DOMAIN-SUFFIX,fbthirdpartypixel.com
